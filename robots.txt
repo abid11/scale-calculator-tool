@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://scale-calculator-tool.vercel.app/sitemap.xml
